@@ -44,5 +44,6 @@
       "description": "On, Cache Maxxer reads the model price table from Anthropic's pricing page once a day, so new models and price changes show without an update. Off, it uses the prices it shipped with.",
       "default": "on"
     }
-  }
+  },
+  "hooks": {}
 }
